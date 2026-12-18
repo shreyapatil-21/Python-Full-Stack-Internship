@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Navigation Bar</title>
+<style>
+        nav {
+            background-color: navy;
+            padding: 15px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 15px;
+        }
+        nav a:hover {
+            background-color: blue;
+        }
+</style>
+</head>
+<body>
+<nav>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Services</a>
+<a href="#">Contact</a>
+</nav>
+</body>
+</html>
+Practical 4: Use Flexbox to Arrange Cards or Sections
+File name: flexbox.html
+<!DOCTYPE html>
+<html>
+<head>
+<title>Flexbox Cards</title>
+<style>
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .card {
+            background-color: lightblue;
+            padding: 30px;
+            width: 150px;
+            text-align: center;
+            border-radius: 10px;
+        }
+</style>
+</head>
+<body>
+<h1>Student Cards</h1>
+<div class="container">
+<div class="card">Student 1</div>
+<div class="card">Student 2</div>
+<div class="card">Student 3</div>
+</div>
+</body>
+</html>
